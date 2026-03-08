@@ -16,3 +16,7 @@ automation.log
 
 # Sensitive files
 config.py
+# PyInstaller
+build/
+dist/
+*.spec
